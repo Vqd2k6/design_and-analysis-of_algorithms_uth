@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.doc
+
+# C++ build artifacts
+*.out
+*.exe
+*.o
+*.obj
+build/
+
+# Editor / IDE
+.vscode/
+.idea/
