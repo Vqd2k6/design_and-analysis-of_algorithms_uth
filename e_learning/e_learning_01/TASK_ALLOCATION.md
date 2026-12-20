@@ -52,13 +52,13 @@ Mỗi thành viên làm việc trên **1 nhánh Git riêng** và nộp vào **fi
 | TT | Thành viên | Vai trò | Nhánh Git | Nhiệm vụ chi tiết | Trọng số | File bàn giao |
 | :-: | :--- | :--- | :--- | :--- | :-: | :--- |
 | 1 | `vqd2k6` | **Nhóm trưởng** (Merge, Review, Tổng hợp & Nộp bài) | `vqd2k6` | Khởi tạo nhánh & quy trình Git; điều phối tiến độ; review toán học & code C++ của TV2–TV8; biên dịch & chạy kiểm chứng chéo kết quả câu 3a/3c; merge PR từ 7 thành viên; hoàn thiện bảng đánh giá mức độ tham gia; tổng hợp & định dạng file `PTTKGT-EL1-NHOM-[SỐ NHÓM].DOCX`; nộp bài đại diện lên course. | Quản lý, QA & tổng hợp | `TASK_ALLOCATION.md`, `PTTKGT-EL1-NHOM-[SỐ NHÓM].DOCX` |
-| 2 | `[Họ tên TV2]` | Thành viên | `el1/tv2-bubble-sort` | **Bài 1:** Trình bày giả mã Bubble Sort; phát biểu **bất biến vòng lặp** (loop invariant) cho vòng lặp trong và ngoài; chứng minh chặt chẽ 3 tính chất (*Khởi tạo – Duy trì – Kết thúc*); chứng minh **tính dừng**; minh họa chạy tay từng bước trên 1 mảng mẫu nhỏ (4–5 phần tử). | 2.0đ | `submissions/tv2_bai1_bubble_sort.md` |
-| 3 | `[Họ tên TV3]` | Thành viên | `el1/tv3-quicksort-best-worst` | **Bài 2 (Phần 1):** Trình bày ý tưởng chia để trị & giả mã Quick Sort (hàm `Partition` — nêu rõ chọn Lomuto hay Hoare và giữ nhất quán — cùng hàm `QuickSort`); lập hệ thức truy hồi tổng quát; phân tích chi tiết **Best Case** ($O(n \log n)$) và **Worst Case** ($O(n^2)$) bằng phương pháp cây đệ quy / khai triển truy hồi / Định lý Thợ. | 1.5đ | `submissions/tv3_bai2_quicksort_part1.md` |
-| 4 | `[Họ tên TV4]` | Thành viên | `el1/tv4-quicksort-average` | **Bài 2 (Phần 2):** Phân tích chi tiết **Average Case** ($O(n \log n)$) của Quick Sort (lập phương trình kỳ vọng hoặc chứng minh quy nạp); lập bảng tổng hợp so sánh 3 trường hợp (thời gian + nhận xét thêm bộ nhớ ngăn xếp); đánh giá ưu/nhược điểm và đề xuất cải tiến chọn pivot (ngẫu nhiên / median-of-three). | 1.5đ | `submissions/tv4_bai2_quicksort_part2.md` |
-| 5 | `[Họ tên TV5]` | Thành viên | `el1/tv5-bai3a-de-quy` | **Bài 3a.i:** Cài đặt hàm tìm $a_n$ bằng **C++ dùng đệ quy** (kiểm tra đầu vào $n < 0$, trường hợp cơ sở $n = 0, 1$, công thức truy hồi $n > 1$); biên dịch & chạy bộ test chuẩn ($n = 0, 1, 2, 3, 4, 5, 10, 15, 20$); lưu code sạch có chú thích + dán kết quả màn hình (và ảnh chụp terminal nếu cần) để nhóm trưởng copy vào `.DOCX`. | 1.25đ | `submissions/tv5_bai3a_recursive.cpp`, `submissions/tv5_bai3a_recursive_result.md` |
-| 6 | `[Họ tên TV6]` | Thành viên | `el1/tv6-bai3a-khong-de-quy` | **Bài 3a.ii:** Cài đặt hàm tìm $a_n$ bằng **C++ không dùng đệ quy** (dùng vòng lặp, chỉ giữ 2 biến trạng thái trước đó — bộ nhớ phụ $O(1)$); chạy **cùng bộ test chuẩn** với TV5 (có thể chạy thêm $n = 35, 36$ để minh họa tốc độ); ghi chú rõ giới hạn kiểu dữ liệu / tràn số nguyên trong C++; lưu code + kết quả chạy. | 1.25đ | `submissions/tv6_bai3a_iterative.cpp`, `submissions/tv6_bai3a_iterative_result.md` |
-| 7 | `[Họ tên TV7]` | Thành viên | `el1/tv7-bai3b-do-phuc-tap` | **Bài 3b:** Phân tích độ phức tạp **thời gian & không gian** của cả 2 hàm (TV5 và TV6): lập hệ thức truy hồi $T(n) = T(n-1) + T(n-2) + O(1)$ cho đệ quy (chứng minh tăng trưởng hàm mũ $O(\phi^n) \subset O(2^n)$ và ngăn xếp $O(n)$) so với không đệ quy ($O(n)$ thời gian, $O(1)$ không gian); lập bảng so sánh; kết luận rõ **nên chọn cách nào và vì sao**. | 1.25đ | `submissions/tv7_bai3b_complexity.md` |
-| 8 | `[Họ tên TV8]` | Thành viên | `el1/tv8-bai3c-toi-uu` | **Bài 3c:** Giải phương trình đặc trưng $r^2 - 6r + 9 = 0$ để tìm **công thức tổng quát** $a_n = (n+1)\cdot 3^n$; đề xuất cách cài đặt tối ưu bằng **lũy thừa nhị phân** (thời gian $O(\log n)$, không gian $O(1)$); so sánh thêm với memoization ($O(n)$ thời gian, $O(n)$ bộ nhớ), nhân ma trận ($O(\log n)$) và công thức đóng $O(1)$ theo mô hình unit-cost (kèm lưu ý sai số số thực `pow()` và số nguyên lớn); cài đặt C++ tối ưu, đối chiếu kết quả khớp TV5/TV6 và đo thời gian chạy minh họa. | 1.25đ | `submissions/tv8_bai3c_optimal.cpp`, `submissions/tv8_bai3c_analysis.md` |
+| 2 | `[Họ tên TV2]` | Thành viên | *(Tự tạo)* | **Bài 1:** Trình bày giả mã Bubble Sort; phát biểu **bất biến vòng lặp** (loop invariant) cho vòng lặp trong và ngoài; chứng minh chặt chẽ 3 tính chất (*Khởi tạo – Duy trì – Kết thúc*); chứng minh **tính dừng**; minh họa chạy tay từng bước trên 1 mảng mẫu nhỏ (4–5 phần tử). | 2.0đ | `submissions/tv2_bai1_bubble_sort.md` |
+| 3 | `[Họ tên TV3]` | Thành viên | *(Tự tạo)* | **Bài 2 (Phần 1):** Trình bày ý tưởng chia để trị & giả mã Quick Sort (hàm `Partition` — nêu rõ chọn Lomuto hay Hoare và giữ nhất quán — cùng hàm `QuickSort`); lập hệ thức truy hồi tổng quát; phân tích chi tiết **Best Case** ($O(n \log n)$) và **Worst Case** ($O(n^2)$) bằng phương pháp cây đệ quy / khai triển truy hồi / Định lý Thợ. | 1.5đ | `submissions/tv3_bai2_quicksort_part1.md` |
+| 4 | `[Họ tên TV4]` | Thành viên | *(Tự tạo)* | **Bài 2 (Phần 2):** Phân tích chi tiết **Average Case** ($O(n \log n)$) của Quick Sort (lập phương trình kỳ vọng hoặc chứng minh quy nạp); lập bảng tổng hợp so sánh 3 trường hợp (thời gian + nhận xét thêm bộ nhớ ngăn xếp); đánh giá ưu/nhược điểm và đề xuất cải tiến chọn pivot (ngẫu nhiên / median-of-three). | 1.5đ | `submissions/tv4_bai2_quicksort_part2.md` |
+| 5 | `[Họ tên TV5]` | Thành viên | *(Tự tạo)* | **Bài 3a.i:** Cài đặt hàm tìm $a_n$ bằng **C++ dùng đệ quy** (kiểm tra đầu vào $n < 0$, trường hợp cơ sở $n = 0, 1$, công thức truy hồi $n > 1$); biên dịch & chạy bộ test chuẩn ($n = 0, 1, 2, 3, 4, 5, 10, 15, 20$); lưu code sạch có chú thích + dán kết quả màn hình (và ảnh chụp terminal nếu cần) để nhóm trưởng copy vào `.DOCX`. | 1.25đ | `submissions/tv5_bai3a_recursive.cpp`, `submissions/tv5_bai3a_recursive_result.md` |
+| 6 | `[Họ tên TV6]` | Thành viên | *(Tự tạo)* | **Bài 3a.ii:** Cài đặt hàm tìm $a_n$ bằng **C++ không dùng đệ quy** (dùng vòng lặp, chỉ giữ 2 biến trạng thái trước đó — bộ nhớ phụ $O(1)$); chạy **cùng bộ test chuẩn** với TV5 (có thể chạy thêm $n = 35, 36$ để minh họa tốc độ); ghi chú rõ giới hạn kiểu dữ liệu / tràn số nguyên trong C++; lưu code + kết quả chạy. | 1.25đ | `submissions/tv6_bai3a_iterative.cpp`, `submissions/tv6_bai3a_iterative_result.md` |
+| 7 | `[Họ tên TV7]` | Thành viên | *(Tự tạo)* | **Bài 3b:** Phân tích độ phức tạp **thời gian & không gian** của cả 2 hàm (TV5 và TV6): lập hệ thức truy hồi $T(n) = T(n-1) + T(n-2) + O(1)$ cho đệ quy (chứng minh tăng trưởng hàm mũ $O(\phi^n) \subset O(2^n)$ và ngăn xếp $O(n)$) so với không đệ quy ($O(n)$ thời gian, $O(1)$ không gian); lập bảng so sánh; kết luận rõ **nên chọn cách nào và vì sao**. | 1.25đ | `submissions/tv7_bai3b_complexity.md` |
+| 8 | `[Họ tên TV8]` | Thành viên | *(Tự tạo)* | **Bài 3c:** Giải phương trình đặc trưng $r^2 - 6r + 9 = 0$ để tìm **công thức tổng quát** $a_n = (n+1)\cdot 3^n$; đề xuất cách cài đặt tối ưu bằng **lũy thừa nhị phân** (thời gian $O(\log n)$, không gian $O(1)$); so sánh thêm với memoization ($O(n)$ thời gian, $O(n)$ bộ nhớ), nhân ma trận ($O(\log n)$) và công thức đóng $O(1)$ theo mô hình unit-cost (kèm lưu ý sai số số thực `pow()` và số nguyên lớn); cài đặt C++ tối ưu, đối chiếu kết quả khớp TV5/TV6 và đo thời gian chạy minh họa. | 1.25đ | `submissions/tv8_bai3c_optimal.cpp`, `submissions/tv8_bai3c_analysis.md` |
 
 > **Phối hợp phụ thuộc:**
 > - **TV3 & TV4** cần thống nhất trước phiên bản `Partition` (Lomuto hoặc Hoare) và quy ước ký hiệu biến ($n, p, q, r$) để nội dung Bài 2 liền mạch.
@@ -98,14 +98,8 @@ Giá trị chính xác (đã kiểm chứng khớp giữa công thức truy hồ
 ```mermaid
 flowchart LR
     M0["main (commit gốc: .gitignore + đề bài PDF)"] --> V["vqd2k6 (Nhóm trưởng: TASK_ALLOCATION.md)"]
-    V --> B2["el1/tv2-bubble-sort"]
-    V --> B3["el1/tv3-quicksort-best-worst"]
-    V --> B4["el1/tv4-quicksort-average"]
-    V --> B5["el1/tv5-bai3a-de-quy"]
-    V --> B6["el1/tv6-bai3a-khong-de-quy"]
-    V --> B7["el1/tv7-bai3b-do-phuc-tap"]
-    V --> B8["el1/tv8-bai3c-toi-uu"]
-    B2 & B3 & B4 & B5 & B6 & B7 & B8 --> PR["Tạo Pull Request vào vqd2k6"]
+    V --> B["Nhánh riêng do từng thành viên tự tạo"]
+    B --> PR["Tạo Pull Request vào vqd2k6"]
     PR --> RV["vqd2k6 review, biên dịch & test chéo"]
     RV --> MG["Merge vào vqd2k6 → merge vào main"]
     MG --> OUT["Xuất bản PTTKGT-EL1-NHOM-SỐ_NHÓM.DOCX"]
@@ -113,29 +107,31 @@ flowchart LR
 
 ### Hướng dẫn thao tác Git cho TV2–TV8
 
+Mỗi thành viên **tự tạo nhánh riêng** từ `vqd2k6` và **tự đặt tên nhánh** (ngắn gọn, rõ nghĩa, không dấu và không chứa khoảng trắng; không bắt buộc theo một tên cố định).
+
 ```bash
 # 1. Lấy code mới nhất từ nhánh vqd2k6
 git fetch origin
 git checkout vqd2k6
 git pull origin vqd2k6
 
-# 2. Tạo nhánh riêng (ví dụ cho TV5)
-git checkout -b el1/tv5-bai3a-de-quy
+# 2. Tự tạo và chuyển sang nhánh riêng của bạn
+git checkout -b <ten-nhanh-cua-ban>
 
 # 3. Đặt bài làm đúng thư mục riêng để tránh conflict
 mkdir -p e_learning/e_learning_01/submissions
-# (thêm file tv5_bai3a_recursive.cpp và tv5_bai3a_recursive_result.md)
+# (thêm file bài làm theo bảng phân công ở Mục 2)
 
 # 4. Commit & đẩy lên GitHub (KHÔNG commit file biên dịch .out/.exe/.o)
 git add e_learning/e_learning_01/submissions/
-git commit -m "feat(el1): add TV5 recursive C++ solution for 3a.i"
-git push -u origin el1/tv5-bai3a-de-quy
+git commit -m "<mo-ta-ngan-phan-da-lam>"
+git push -u origin <ten-nhanh-cua-ban>
 ```
 
 Sau đó mở **Pull Request** trên GitHub với:
 - **Base branch:** `vqd2k6`
-- **Compare branch:** `el1/tv<X>-<ten-nhiem-vu>`
-- **Mô tả PR:** tóm tắt phần đã làm, ảnh/output chạy test (với TV5, TV6, TV8) và tự xác nhận đã đối chiếu số liệu chuẩn ở Mục 3.
+- **Compare branch:** `<ten-nhanh-cua-ban>`
+- **Mô tả PR:** ghi rõ bạn là thành viên nào / làm bài nào, tóm tắt nội dung, ảnh/output chạy test (với TV5, TV6, TV8) và tự xác nhận đã đối chiếu số liệu chuẩn ở Mục 3.
 
 > **Quy tắc bắt buộc:** Thành viên **không sửa trực tiếp** file của người khác hoặc file `TASK_ALLOCATION.md` để tránh xung đột khi `vqd2k6` merge.
 
