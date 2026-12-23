@@ -16,7 +16,7 @@
 | Số lượng thành viên | **8 thành viên** (1 nhóm trưởng + 3 cặp thuật toán + 1 phụ trách Test/Checker/Benchmark) |
 | Chiến lược bắt buộc | **Đúng 3 chiến lược cốt lõi:** (1) Vét cạn / Quay lui có cắt tỉa, (2) Quy hoạch động Bitmask, (3) Tham lam DSATUR + Best-Fit |
 | Ngôn ngữ lập trình | **`C++17`** (`g++ -std=c++17 -O2 -Wall -Wextra`) |
-| Hạn nộp trên course | **`06/01/2027 18:00`** *(mốc 14 ngày từ `23/12/2026`; giữ buffer trước `23:59`)* |
+| Hạn nộp trên course | **`11/01/2027 18:00`** *(mốc 19 ngày từ `23/12/2026`; giữ buffer trước `23:59`)* |
 | Tên file nén nộp cuối | **`PTTKGT_NHOM_1.ZIP`** |
 | File báo cáo & slides | `PTTKGT_NHOM_1_BAOCAO.docx` & `PTTKGT_NHOM_1_SLIDES.pptx` *(kèm bản `.pdf` dự phòng)* |
 | Người đại diện nộp bài | `vqd2k6` (Nhóm trưởng) |
@@ -147,73 +147,73 @@ Sau đó mở **Pull Request** trên GitHub với:
 
 ---
 
-## 6. Lịch deadline chi tiết 14 ngày (`23/12/2026` → `06/01/2027`)
+## 6. Lịch deadline chi tiết (`23/12/2026` → `11/01/2027`, 19 ngày)
 
-> **Lưu ý nghỉ lễ:** `01/01/2027` là Tết Dương Lịch nên toàn bộ 6 bản code được đặt hạn **trước giao thừa (`29/12/2026`)**; khoảng `31/12/2026 – 01/01/2027` chỉ dùng làm vùng đệm nhẹ để các cặp đọc review chéo online.
+> **Lưu ý nghỉ lễ:** `31/12/2026 – 01/01/2027` là dịp Tết Dương Lịch nên **không đặt deadline cứng** trong 2 ngày này; lý thuyết + hạ tầng test chốt trước giao thừa (`30/12`), hạn nộp 6 bản code đặt sau kỳ nghỉ (`03/01/2027`).
 
 ### 6.1. Tổng quan mốc theo ngày
 
 | Ngày | Thứ | Mốc giai đoạn | Kết quả bắt buộc đạt được |
 | :--- | :-: | :--- | :--- |
 | `23/12/2026` *(Ngày 0)* | T4 | Khởi động | TV1 khóa `PROBLEM_SPEC.md`, `TASK_ALLOCATION.md`, khung thư mục; đẩy & merge vào `main` khi chốt để cả nhóm kéo về. |
-| `25/12/2026` *(Ngày 2)* | T6 | Chốt thiết kế | TV8 nộp `BENCHMARK_DESIGN.md` (`18:00`), TV1 duyệt (`23:59`). 3 cặp thống nhất thiết kế chung & tạo nhánh riêng (`21:00`). |
-| `28/12/2026` *(Ngày 5)* | T2 | Lý thuyết & Hạ tầng test | Xong PR Mục 3 (TV2), Mục 4 (TV3), Mục 5 (TV4–TV5); TV8 xong `generate_tests.cpp`, `data/inputs/`, `checker.cpp`, `run_benchmarks.sh`. |
-| `29/12/2026` *(Ngày 6)* | T3 | Code xong 6 bản | Cả 3 cặp (TV2–TV7) mở PR đầy đủ **6 file code độc lập** trong `submissions/`, biên dịch sạch `C++17` và pass test mẫu. |
-| `30/12/2026` *(Ngày 7)* | T4 | Benchmark nội bộ | TV8 chạy so sánh cả 6 bản (`data/internal_comparison/`); TV1 hoàn tất review kỹ thuật sơ bộ. |
-| `31/12 – 01/01` *(Ngày 8–9)* | T5–T6 | Vùng đệm Tết Dương | Các cặp đọc review chéo code bạn cùng cặp qua GitHub, ghi nhận xét để sẵn sàng chốt ngày `02/01` *(không giao code nặng)*. |
-| `02/01/2027` *(Ngày 10)* | T7 | Chốt 3 bản chính & Outputs | Mỗi cặp chốt 1 bản tốt nhất vào `src/`, xong Mục 6–7 & `contrib_tv2..5.md` (`18:00`); TV1 merge `src/` (`20:00`); TV8 xuất `data/outputs/` + `summary_benchmark.csv` & `contrib_tv8.md` (`22:00`). |
-| `03/01/2027` *(Ngày 11)* | CN | Thực nghiệm & Kết luận | TV6 xong bảng/biểu đồ Mục 8 & `contrib_tv6.md`; TV7 xong phân tích/dự thảo kết luận Mục 8 & `contrib_tv7.md`; TV1 xong Mục 1–2–9–10, `src/README.md`, `contrib_tv1.md`. |
-| `04/01/2027` *(Ngày 12)* | T2 | Ghép bản hoàn chỉnh | TV1 ghép **`PTTKGT_NHOM_1_BAOCAO.docx`**, **`PTTKGT_NHOM_1_SLIDES.pptx` (+ `.pdf`)**, **`slides/QA_PREP.md`** gửi cả nhóm đọc rà soát. |
-| `05/01/2027` *(Ngày 13)* | T3 | Mock defense & Đóng gói | Chạy thử báo cáo + vấn đáp cả 8 TV; chốt sửa lỗi cuối; TV1 đóng gói & test giải nén **`PTTKGT_NHOM_1.ZIP`**. |
-| **`06/01/2027` *(Ngày 14)*** | **T4** | **HẠN NỘP CHÍNH THỨC** | **TV1 nộp `PTTKGT_NHOM_1.ZIP` lên course trước `18:00`** (giữ buffer 6h trước `23:59`) & chụp minh chứng gửi cả nhóm. |
+| `26/12/2026` *(Ngày 3)* | T7 | Chốt thiết kế | TV8 nộp `BENCHMARK_DESIGN.md` (`18:00`), TV1 duyệt (`23:59`). 3 cặp thống nhất thiết kế chung & tạo nhánh riêng (`21:00`). |
+| `30/12/2026` *(Ngày 7)* | T4 | Lý thuyết & Hạ tầng test | Xong PR Mục 3 (TV2), Mục 4 (TV3), Mục 5 (TV4–TV5); TV8 xong `generate_tests.cpp`, `data/inputs/`, `checker.cpp`, `run_benchmarks.sh`. |
+| `31/12 – 01/01` *(Ngày 8–9)* | T5–T6 | Nghỉ Tết Dương Lịch | Vùng đệm nghỉ lễ — thành viên chủ động sắp xếp code sớm nếu muốn *(không đặt deadline cứng)*. |
+| `03/01/2027` *(Ngày 11)* | CN | Code xong 6 bản | Cả 3 cặp (TV2–TV7) mở PR đầy đủ **6 file code độc lập** trong `submissions/`, biên dịch sạch `C++17`, pass test mẫu & input TV8. |
+| `04/01/2027` *(Ngày 12)* | T2 | Benchmark nội bộ | TV8 chạy so sánh cả 6 bản (`data/internal_comparison/`); TV1 hoàn tất review kỹ thuật sơ bộ. |
+| `06/01/2027` *(Ngày 14)* | T4 | Chốt 3 bản chính & Outputs | Mỗi cặp review chéo, chốt 1 bản tốt nhất vào `src/`, xong Mục 6–7 & `contrib_tv2..5.md` (`18:00`); TV1 merge `src/` (`20:00`); TV8 xuất `data/outputs/` + `summary_benchmark.csv` & `contrib_tv8.md` (`22:00`). |
+| `08/01/2027` *(Ngày 16)* | T6 | Thực nghiệm & Kết luận | TV6 xong bảng/biểu đồ Mục 8 & `contrib_tv6.md`; TV7 xong phân tích/dự thảo kết luận Mục 8 & `contrib_tv7.md`; TV1 xong Mục 1–2–9–10, `src/README.md`, `contrib_tv1.md`. |
+| `09/01/2027` *(Ngày 17)* | T7 | Ghép bản hoàn chỉnh | TV1 ghép **`PTTKGT_NHOM_1_BAOCAO.docx`**, **`PTTKGT_NHOM_1_SLIDES.pptx` (+ `.pdf`)**, **`slides/QA_PREP.md`** gửi cả nhóm đọc rà soát. |
+| `10/01/2027` *(Ngày 18)* | CN | Mock defense & Đóng gói | Chạy thử báo cáo + vấn đáp cả 8 TV (`20:00–21:30`); chốt sửa lỗi cuối; TV1 đóng gói & test giải nén sạch **`PTTKGT_NHOM_1.ZIP`** (`23:59`). |
+| **`11/01/2027` *(Ngày 19)*** | **T2** | **HẠN NỘP CHÍNH THỨC** | **TV1 nộp `PTTKGT_NHOM_1.ZIP` lên course trước `18:00`** (giữ buffer 6h trước `23:59`) & chụp minh chứng gửi cả nhóm. |
 
 ### 6.2. Deadline & công việc cần đạt cụ thể cho từng thành viên
 
 | Thành viên | Deadline | Công việc cụ thể & tiêu chí đạt (Definition of Done) | Chuyển giao cho |
 | :--- | :--- | :--- | :--- |
 | **TV1 (`vqd2k6`)** *(Nhóm trưởng)* | `23/12/2026 23:59` | Khóa `PROBLEM_SPEC.md`, `TASK_ALLOCATION.md`, khung thư mục; khi chốt thì push & merge vào `main` gửi nhóm. | Cả nhóm (TV2–TV8) |
-| | `25/12/2026 23:59` | Duyệt `data/BENCHMARK_DESIGN.md` của TV8; xác nhận 3 cặp đã tạo nhánh & thống nhất thiết kế chung. | TV8, 3 cặp |
-| | `30/12/2026 23:59` | Review kỹ thuật PR của Mục 3–4–5 và 6 bản code; gắn cờ lỗi biên/format để sửa kịp. | TV2–TV7 |
-| | `02/01/2027 20:00` | Chủ trì họp ngắn chốt **3 bản đại diện** đưa vào `src/` (lưu 6 bản ở `submissions/`), merge vào `main`. | TV8 |
-| | `03/01/2027 23:59` | Hoàn thiện Mục 1 (Trang bìa), Mục 2 (Bảng 4 cột), Mục 9 (Kết luận), Mục 10 (Tài liệu tham khảo), `src/README.md`, `slides/contrib_tv1.md`. | Bản ghép tổng |
-| | `04/01/2027 23:59` | Ghép đủ `PTTKGT_NHOM_1_BAOCAO.docx` (10 mục + phụ lục), `PTTKGT_NHOM_1_SLIDES.pptx` (+ `.pdf`), `slides/QA_PREP.md`. | Cả nhóm rà soát |
-| | `05/01/2027 23:59` | Điều phối mock defense, hoàn tất sửa cuối, đóng gói `PTTKGT_NHOM_1.ZIP` và giải nén kiểm thử sạch ở thư mục khác. | Sẵn sàng nộp |
-| | `06/01/2027 18:00` | Nộp `PTTKGT_NHOM_1.ZIP` lên course & gửi ảnh chụp minh chứng vào nhóm. | Hoàn tất dự án |
-| **TV2** *(Cặp 1 — Backtracking + Mục 3)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV3 chốt giả mã & chiến lược cắt tỉa Backtracking. | TV3, TV1 |
-| | `28/12/2026 23:59` | Mở PR `docs/sec03_intro.md` (Mục 3: bối cảnh thực tế, mục tiêu, phạm vi, đối tượng). | TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/backtracking/tv2_backtracking.cpp` biên dịch sạch C++17, đúng `PROBLEM_SPEC.md`, hỗ trợ `--time-limit`, pass ví dụ mẫu (`K=3, P=2`). | TV8, TV3 |
-| | `02/01/2027 18:00` | Review chéo PR của TV3; cùng TV3 chốt bản `src/backtracking.cpp`, hoàn thiện `docs/sec06_07_backtracking.md` (Mục 6.1, 7.1 + bảng so sánh 2 bản) và `slides/contrib_tv2.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
-| | `05/01/2027 21:00` | Đọc rà soát bản `.docx`/slides cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV3** *(Cặp 1 — Backtracking + Mục 4)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV2 chốt giả mã & chiến lược cắt tỉa Backtracking. | TV2, TV1 |
-| | `28/12/2026 23:59` | Mở PR `docs/sec04_theory.md` (Mục 4: đồ thị xung đột, Graph Coloring, tính NP-hard, lý thuyết 3 chiến lược). | TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/backtracking/tv3_backtracking.cpp` biên dịch sạch C++17, đúng `PROBLEM_SPEC.md`, hỗ trợ `--time-limit`, pass ví dụ mẫu (`K=3, P=2`). | TV8, TV2 |
-| | `02/01/2027 18:00` | Review chéo PR của TV2; cùng TV2 chốt `src/backtracking.cpp`, hoàn thiện `docs/sec06_07_backtracking.md` (phần độ phức tạp & lý do chọn bản chính) và `slides/contrib_tv3.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
-| | `05/01/2027 21:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV4** *(Cặp 2 — DP Bitmask + Mục 5.1)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV5 chốt trạng thái `dp[mask]`, `validSlot`, `MAX_N_DP`. | TV5, TV1 |
-| | `28/12/2026 23:59` | Mở PR phần mô hình hình thức I/O & ràng buộc cứng/mềm trong `docs/sec05_problem_analysis.md`. | TV5, TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/dp_bitmask/tv4_dp_bitmask.cpp` biên dịch sạch C++17, truy vết đủ lịch thi, trả `OUT_OF_SCOPE` an toàn khi `N > MAX_N_DP`, pass ví dụ mẫu. | TV8, TV5 |
-| | `02/01/2027 18:00` | Review chéo PR của TV5; cùng TV5 chốt `src/dp_bitmask.cpp`, hoàn thiện `docs/sec06_07_dp_bitmask.md` (Mục 6.2, 7.2 + bảng so sánh 2 bản) và `slides/contrib_tv4.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
-| | `05/01/2027 21:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV5** *(Cặp 2 — DP Bitmask + Mục 5.2)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV4 chốt trạng thái `dp[mask]`, `validSlot`, `MAX_N_DP`. | TV4, TV1 |
-| | `28/12/2026 23:59` | Hoàn thiện phần chứng minh cấu trúc con tối ưu của $(K, P)$, trường hợp biên & tiêu chí đánh giá trong `docs/sec05_problem_analysis.md`. | TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/dp_bitmask/tv5_dp_bitmask.cpp` biên dịch sạch C++17, truy vết đúng, trả `OUT_OF_SCOPE` an toàn, pass ví dụ mẫu. | TV8, TV4 |
-| | `02/01/2027 18:00` | Review chéo PR của TV4; cùng TV4 chốt `src/dp_bitmask.cpp`, hoàn thiện `docs/sec06_07_dp_bitmask.md` (độ phức tạp $O(3^N)/O(2^N)$ & lý do chọn bản chính) và `slides/contrib_tv5.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
-| | `05/01/2027 21:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV6** *(Cặp 3 — Greedy DSATUR + Mục 8 bảng/biểu đồ)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV7 chốt quy tắc DSATUR + phá hòa sĩ số + gán phòng Best-Fit. | TV7, TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/greedy/tv6_greedy.cpp` biên dịch sạch C++17, chạy mượt tới `N = 200`, đúng `PROBLEM_SPEC.md`, pass ví dụ mẫu. | TV8, TV7 |
-| | `02/01/2027 18:00` | Review chéo PR của TV7; cùng TV7 chốt `src/greedy.cpp`, hoàn thiện `docs/sec06_07_greedy.md` (Mục 6.3, 7.3 + bảng so sánh 2 bản). | TV1, TV8 |
-| | `03/01/2027 23:59` | Từ `summary_benchmark.csv` của TV8, hoàn thành bảng số liệu & biểu đồ (`docs/charts/*`: thời gian thang log, so sánh $K$, $P$, `gap`) trong `docs/sec08_evaluation.md` và `slides/contrib_tv6.md`. | TV7, TV1 |
-| | `05/01/2027 21:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV7** *(Cặp 3 — Greedy DSATUR + Mục 8 phân tích)* | `25/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV6 chốt quy tắc DSATUR + phá hòa sĩ số + gán phòng Best-Fit. | TV6, TV1 |
-| | `29/12/2026 23:59` | Mở PR `submissions/greedy/tv7_greedy.cpp` biên dịch sạch C++17, chạy mượt tới `N = 200`, đúng `PROBLEM_SPEC.md`, pass ví dụ mẫu. | TV8, TV6 |
-| | `02/01/2027 18:00` | Review chéo PR của TV6; cùng TV6 chốt `src/greedy.cpp`, hoàn thiện `docs/sec06_07_greedy.md` (giải thích bẫy tham lam, độ phức tạp đa thức & lý do chọn bản chính). | TV1, TV8 |
-| | `03/01/2027 23:59` | Hoàn thiện phân tích ưu/nhược điểm 3 chiến lược & dự thảo kết luận chọn chiến lược theo quy mô trong `docs/sec08_evaluation.md` và `slides/contrib_tv7.md`. | TV1 |
-| | `05/01/2027 21:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
-| **TV8** *(Test, Checker & Benchmark)* | `25/12/2026 18:00` | Mở PR `data/BENCHMARK_DESIGN.md` (danh sách test, chỉ số đo mở rộng, rubric chọn bản đại diện) gửi TV1 duyệt. | TV1 |
-| | `28/12/2026 23:59` | Mở PR `scripts/generate_tests.cpp`, `data/inputs/` (đủ biên nhỏ, kiểm tay, bẫy tham lam, ngưỡng DP, stress test, vô nghiệm), `src/checker.cpp` (đã test cả output cố tình sai) và `scripts/run_benchmarks.sh`. | Cả 3 cặp |
-| | `30/12/2026 23:59` | Chạy benchmark so sánh **cả 6 bản độc lập**, commit `data/internal_comparison/` + bảng số liệu nội bộ (kèm kiểm tra `checker.cpp`). | TV1, 3 cặp |
-| | `02/01/2027 22:00` | Sau khi 3 bản chính vào `src/`, chạy lại xuất `data/outputs/` chính thức + `summary_benchmark.csv` (100% pass `checker.cpp`) và hoàn thành `slides/contrib_tv8.md` (2–3 slide + ≥ 3 Q&A). | TV6, TV7, TV1 |
-| | `05/01/2027 21:00` | Xác nhận gói `data/` trong `PTTKGT_NHOM_1.ZIP` sạch/đủ và tham gia mock defense phần mình. | TV1, cả nhóm |
+| | `26/12/2026 23:59` | Duyệt `data/BENCHMARK_DESIGN.md` của TV8; xác nhận 3 cặp đã tạo nhánh & thống nhất thiết kế chung. | TV8, 3 cặp |
+| | `04/01/2027 23:59` | Review kỹ thuật PR của Mục 3–4–5 và 6 bản code; gắn cờ lỗi biên/format để sửa kịp. | TV2–TV7 |
+| | `06/01/2027 20:00` | Chủ trì họp ngắn chốt **3 bản đại diện** đưa vào `src/` (lưu 6 bản ở `submissions/`), merge vào `main`. | TV8 |
+| | `08/01/2027 23:59` | Hoàn thiện Mục 1 (Trang bìa), Mục 2 (Bảng 4 cột), Mục 9 (Kết luận), Mục 10 (Tài liệu tham khảo), `src/README.md`, `slides/contrib_tv1.md`. | Bản ghép tổng |
+| | `09/01/2027 23:59` | Ghép đủ `PTTKGT_NHOM_1_BAOCAO.docx` (10 mục + phụ lục), `PTTKGT_NHOM_1_SLIDES.pptx` (+ `.pdf`), `slides/QA_PREP.md`. | Cả nhóm rà soát |
+| | `10/01/2027 23:59` | Điều phối mock defense, hoàn tất sửa cuối, đóng gói `PTTKGT_NHOM_1.ZIP` và giải nén kiểm thử sạch ở thư mục khác. | Sẵn sàng nộp |
+| | `11/01/2027 18:00` | Nộp `PTTKGT_NHOM_1.ZIP` lên course & gửi ảnh chụp minh chứng vào nhóm. | Hoàn tất dự án |
+| **TV2** *(Cặp 1 — Backtracking + Mục 3)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV3 chốt giả mã & chiến lược cắt tỉa Backtracking. | TV3, TV1 |
+| | `30/12/2026 23:59` | Mở PR `docs/sec03_intro.md` (Mục 3: bối cảnh thực tế, mục tiêu, phạm vi, đối tượng). | TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/backtracking/tv2_backtracking.cpp` biên dịch sạch C++17, đúng `PROBLEM_SPEC.md`, hỗ trợ `--time-limit`, pass ví dụ mẫu (`K=3, P=2`). | TV8, TV3 |
+| | `06/01/2027 18:00` | Review chéo PR của TV3; cùng TV3 chốt bản `src/backtracking.cpp`, hoàn thiện `docs/sec06_07_backtracking.md` (Mục 6.1, 7.1 + bảng so sánh 2 bản) và `slides/contrib_tv2.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
+| | `10/01/2027 20:00` | Đọc rà soát bản `.docx`/slides cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV3** *(Cặp 1 — Backtracking + Mục 4)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV2 chốt giả mã & chiến lược cắt tỉa Backtracking. | TV2, TV1 |
+| | `30/12/2026 23:59` | Mở PR `docs/sec04_theory.md` (Mục 4: đồ thị xung đột, Graph Coloring, tính NP-hard, lý thuyết 3 chiến lược). | TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/backtracking/tv3_backtracking.cpp` biên dịch sạch C++17, đúng `PROBLEM_SPEC.md`, hỗ trợ `--time-limit`, pass ví dụ mẫu (`K=3, P=2`). | TV8, TV2 |
+| | `06/01/2027 18:00` | Review chéo PR của TV2; cùng TV2 chốt `src/backtracking.cpp`, hoàn thiện `docs/sec06_07_backtracking.md` (phần độ phức tạp & lý do chọn bản chính) và `slides/contrib_tv3.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
+| | `10/01/2027 20:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV4** *(Cặp 2 — DP Bitmask + Mục 5.1)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV5 chốt trạng thái `dp[mask]`, `validSlot`, `MAX_N_DP`. | TV5, TV1 |
+| | `30/12/2026 23:59` | Mở PR phần mô hình hình thức I/O & ràng buộc cứng/mềm trong `docs/sec05_problem_analysis.md`. | TV5, TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/dp_bitmask/tv4_dp_bitmask.cpp` biên dịch sạch C++17, truy vết đủ lịch thi, trả `OUT_OF_SCOPE` an toàn khi `N > MAX_N_DP`, pass ví dụ mẫu. | TV8, TV5 |
+| | `06/01/2027 18:00` | Review chéo PR của TV5; cùng TV5 chốt `src/dp_bitmask.cpp`, hoàn thiện `docs/sec06_07_dp_bitmask.md` (Mục 6.2, 7.2 + bảng so sánh 2 bản) và `slides/contrib_tv4.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
+| | `10/01/2027 20:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV5** *(Cặp 2 — DP Bitmask + Mục 5.2)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV4 chốt trạng thái `dp[mask]`, `validSlot`, `MAX_N_DP`. | TV4, TV1 |
+| | `30/12/2026 23:59` | Hoàn thiện phần chứng minh cấu trúc con tối ưu của $(K, P)$, trường hợp biên & tiêu chí đánh giá trong `docs/sec05_problem_analysis.md`. | TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/dp_bitmask/tv5_dp_bitmask.cpp` biên dịch sạch C++17, truy vết đúng, trả `OUT_OF_SCOPE` an toàn, pass ví dụ mẫu. | TV8, TV4 |
+| | `06/01/2027 18:00` | Review chéo PR của TV4; cùng TV4 chốt `src/dp_bitmask.cpp`, hoàn thiện `docs/sec06_07_dp_bitmask.md` (độ phức tạp $O(3^N)/O(2^N)$ & lý do chọn bản chính) và `slides/contrib_tv5.md` (2–3 slide + ≥ 3 Q&A). | TV1, TV8 |
+| | `10/01/2027 20:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV6** *(Cặp 3 — Greedy DSATUR + Mục 8 bảng/biểu đồ)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV7 chốt quy tắc DSATUR + phá hòa sĩ số + gán phòng Best-Fit. | TV7, TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/greedy/tv6_greedy.cpp` biên dịch sạch C++17, chạy mượt tới `N = 200`, đúng `PROBLEM_SPEC.md`, pass ví dụ mẫu. | TV8, TV7 |
+| | `06/01/2027 18:00` | Review chéo PR của TV7; cùng TV7 chốt `src/greedy.cpp`, hoàn thiện `docs/sec06_07_greedy.md` (Mục 6.3, 7.3 + bảng so sánh 2 bản). | TV1, TV8 |
+| | `08/01/2027 23:59` | Từ `summary_benchmark.csv` của TV8, hoàn thành bảng số liệu & biểu đồ (`docs/charts/*`: thời gian thang log, so sánh $K$, $P$, `gap`) trong `docs/sec08_evaluation.md` và `slides/contrib_tv6.md`. | TV7, TV1 |
+| | `10/01/2027 20:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV7** *(Cặp 3 — Greedy DSATUR + Mục 8 phân tích)* | `26/12/2026 21:00` | Tạo nhánh riêng từ `main`; cùng TV6 chốt quy tắc DSATUR + phá hòa sĩ số + gán phòng Best-Fit. | TV6, TV1 |
+| | `03/01/2027 23:59` | Mở PR `submissions/greedy/tv7_greedy.cpp` biên dịch sạch C++17, chạy mượt tới `N = 200`, đúng `PROBLEM_SPEC.md`, pass ví dụ mẫu. | TV8, TV6 |
+| | `06/01/2027 18:00` | Review chéo PR của TV6; cùng TV6 chốt `src/greedy.cpp`, hoàn thiện `docs/sec06_07_greedy.md` (giải thích bẫy tham lam, độ phức tạp đa thức & lý do chọn bản chính). | TV1, TV8 |
+| | `08/01/2027 23:59` | Hoàn thiện phân tích ưu/nhược điểm 3 chiến lược & dự thảo kết luận chọn chiến lược theo quy mô trong `docs/sec08_evaluation.md` và `slides/contrib_tv7.md`. | TV1 |
+| | `10/01/2027 20:00` | Đọc rà soát bản cuối và tham gia mock defense phần mình. | Cả nhóm |
+| **TV8** *(Test, Checker & Benchmark)* | `26/12/2026 18:00` | Mở PR `data/BENCHMARK_DESIGN.md` (danh sách test, chỉ số đo mở rộng, rubric chọn bản đại diện) gửi TV1 duyệt. | TV1 |
+| | `30/12/2026 23:59` | Mở PR `scripts/generate_tests.cpp`, `data/inputs/` (đủ biên nhỏ, kiểm tay, bẫy tham lam, ngưỡng DP, stress test, vô nghiệm), `src/checker.cpp` (đã test cả output cố tình sai) và `scripts/run_benchmarks.sh`. | Cả 3 cặp |
+| | `04/01/2027 23:59` | Chạy benchmark so sánh **cả 6 bản độc lập**, commit `data/internal_comparison/` + bảng số liệu nội bộ (kèm kiểm tra `checker.cpp`). | TV1, 3 cặp |
+| | `06/01/2027 22:00` | Sau khi 3 bản chính vào `src/`, chạy lại xuất `data/outputs/` chính thức + `summary_benchmark.csv` (100% pass `checker.cpp`) và hoàn thành `slides/contrib_tv8.md` (2–3 slide + ≥ 3 Q&A). | TV6, TV7, TV1 |
+| | `10/01/2027 20:00` | Xác nhận gói `data/` trong `PTTKGT_NHOM_1.ZIP` sạch/đủ và tham gia mock defense phần mình. | TV1, cả nhóm |
 
 > **Quy tắc xử lý trễ hạn (Escalation):** Thành viên dự kiến trễ phải báo nhóm trưởng trước ít nhất **12 giờ** kèm phần đã xong và lý do. Quá hạn **2 giờ** chưa có cập nhật, bạn cùng cặp hoặc `vqd2k6` sẽ tiếp quản phần chặn luồng để không kéo trễ chuỗi phụ thuộc (và ghi nhận đúng mức độ tham gia vào bảng Mục 2).
 
