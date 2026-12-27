@@ -1,4 +1,4 @@
-# Bubble Sort — Đẩy phần tử nhỏ nhất về đầu mảng
+# Câu 1: Bubble Sort 
 
 **Quy ước:** mảng `A[0..n-1]`, sắp xếp tăng dần, n = 5, mảng mẫu `A = [5, 3, 8, 4, 2]`.
 
