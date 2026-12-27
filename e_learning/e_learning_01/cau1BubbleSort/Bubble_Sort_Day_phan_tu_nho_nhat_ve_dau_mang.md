@@ -1,4 +1,4 @@
-# Câu 1: Bubble Sort 
+# Bubble Sort — Đẩy phần tử nhỏ nhất về đầu mảng
 
 **Quy ước:** mảng `A[0..n-1]`, sắp xếp tăng dần, n = 5, mảng mẫu `A = [5, 3, 8, 4, 2]`.
 
@@ -31,14 +31,14 @@ Cơ chế: vòng trong quét **từ cuối mảng về đầu đoạn chưa sort
 
 Ba điều đầu nói rằng phần đầu mảng đã xong và đúng; điều thứ tư đảm bảo thuật toán chỉ tráo đổi vị trí chứ không làm mất phần tử nào.
 
-#### ① Khởi tạo (i = 0)
+#### 1. Khởi tạo (i = 0)
 
 Trước vòng lặp đầu tiên, `i = 0` nên đoạn `A[0..i-1]` là đoạn rỗng.
 
 - (1), (2), (3) đúng hiển nhiên vì không có phần tử nào để kiểm tra.
 - (4) đúng vì `A` chưa bị thay đổi gì — nó chính là mảng gốc.
 
-#### ② Duy trì (từ `i` sang `i + 1`)
+#### 2. Duy trì (từ `i` sang `i + 1`)
 
 Giả sử cả 4 điều trên đúng ngay trước vòng lặp thứ `i` (với `i < n - 1`). Gọi `S = A[i..n-1]` là đoạn chưa xong tại thời điểm đó.
 
@@ -56,7 +56,7 @@ Bước 2 — Kiểm tra lại 4 điều kiện cho `i + 1`:
 
 → Cả 4 điều kiện đúng cho `i + 1`. Vậy invariant được bảo toàn qua mỗi vòng lặp.
 
-#### ③ Kết thúc
+#### 3. Kết thúc
 
 Vòng ngoài dừng khi `i = n - 1`. Áp dụng invariant tại thời điểm này:
 
@@ -76,11 +76,11 @@ Gọi `S = A[i..n-1]` là trạng thái đoạn mảng ngay **trước khi vòng
 
 > `A[j] = min(S_{≥j})`
 
-### ① Khởi tạo
+### 2. Khởi tạo
 
 Tại `j = n-1` (lần lặp đầu tiên): đoạn `{j, …, n-1}` chỉ có một phần tử `A[n-1]` → `min(S_{≥n-1}) = A[n-1]` → đúng hiển nhiên.
 
-### ② Duy trì
+### 2. Duy trì
 
 Giả sử trước lượt `j`, `A[j] = min(S_{≥j})`. Lượt này so sánh `A[j-1]` với `A[j]`:
 
@@ -89,13 +89,13 @@ Giả sử trước lượt `j`, `A[j] = min(S_{≥j})`. Lượt này so sánh `
 
 Cả hai trường hợp đều cho: sau bước này, giá trị tại vị trí `j-1` bằng `min(S_{≥j-1})`. Biến điều khiển giảm xuống `j-1` → invariant đúng cho lượt lặp kế tiếp.
 
-### ③ Kết thúc
+### 3. Kết thúc
 
 Vòng trong dừng sau khi thực hiện xong lượt `j = i+1`. Áp dụng invariant ngay sau lượt đó (với chỉ số mới `j-1 = i`):
 
 > **`A[i] = min(S_{≥i}) = min(S)`**
 
-Đây chính là kết quả được dùng làm tiền đề trong bước Maintenance của vòng ngoài (mục 2②).
+Đây chính là kết quả được dùng làm tiền đề trong bước Maintenance của vòng ngoài (mục 2.2).
 
 ---
 
@@ -164,7 +164,7 @@ Vòng ngoài dừng khi `i` đạt `n-1 = 4` → kết quả cuối: `A = [2, 3,
 
 **Đối chiếu invariant:**
 
-- Sau `i=0`: `A[0]=2` = min toàn mảng gốc `{5,3,8,4,2}` ✓ (P2 với i=1)
-- Sau `i=1`: `A[1]=3` = min của phần còn lại `{5,8,4,3,2}\{2}` = `{5,3,8,4}` ✓
-- Sau `i=2`: `A[2]=4` = min của `{5,8,4}` ✓
-- Sau `i=3`: `A[0..3]=[2,3,4,5]` tăng dần và `≤ A[4]=8` ✓ → khớp đúng kết quả đã chứng minh tại bước Kết thúc (mục 2③).
+- Sau `i=0`: `A[0]=2` = min toàn mảng gốc `{5,3,8,4,2}`  (P2 với i=1)
+- Sau `i=1`: `A[1]=3` = min của phần còn lại `{5,8,4,3,2}\{2}` = `{5,3,8,4}` 
+- Sau `i=2`: `A[2]=4` = min của `{5,8,4}` 
+- Sau `i=3`: `A[0..3]=[2,3,4,5]` tăng dần và `≤ A[4]=8` → khớp đúng kết quả đã chứng minh tại bước Kết thúc (mục 2.3).
