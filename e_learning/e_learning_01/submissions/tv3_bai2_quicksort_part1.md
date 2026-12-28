@@ -1,6 +1,6 @@
 # Bài 2 (Phần 1): Thuật toán Quick Sort
 
-**Thành viên thực hiện:** TV3 — `[Họ tên TV3]`  
+**Thành viên thực hiện:** TV3 — `[Trương Tấn Kiệt]`  
 **Phân công:** Ý tưởng chia để trị, giả mã Quick Sort, hệ thức truy hồi tổng quát, phân tích Best Case & Worst Case.
 
 ---
